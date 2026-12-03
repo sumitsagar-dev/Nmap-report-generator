@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic demonstration data only. It is not a real network scan. -->
+<nmaprun scanner="nmap" args="nmap -sV -oX sample_scan.xml 192.168.56.0/24" startstr="Synthetic demonstration scan">
+  <host><status state="up"/><address addr="192.168.56.10" addrtype="ipv4"/><hostnames><hostname name="demo-web.lab"/></hostnames><ports>
+    <port protocol="tcp" portid="22"><state state="open"/><service name="ssh" product="OpenSSH" version="9.2"/></port>
+    <port protocol="tcp" portid="80"><state state="open"/><service name="http" product="nginx" version="1.24"/></port>
+    <port protocol="tcp" portid="23"><state state="closed"/><service name="telnet"/></port>
+  </ports></host>
+  <host><status state="up"/><address addr="192.168.56.20" addrtype="ipv4"/><hostnames><hostname name="demo-files.lab"/></hostnames><ports>
+    <port protocol="tcp" portid="21"><state state="open"/><service name="ftp" product="vsftpd" version="3.0.5"/></port>
+    <port protocol="tcp" portid="445"><state state="open"/><service name="microsoft-ds"/></port>
+    <port protocol="tcp" portid="3389"><state state="filtered"/></port>
+  </ports></host>
+</nmaprun>

@@ -1,0 +1,87 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 1131 >>
+stream
+BT
+/F1 10 Tf
+50 760 Td
+14 TL
+(Network Security Assessment) Tj
+T*
+() Tj
+T*
+(Generated: 2026-12-03 14:58:10 India Standard Time) Tj
+T*
+(Source scan: Synthetic demonstration scan) Tj
+T*
+() Tj
+T*
+(Hosts discovered: 2) Tj
+T*
+(Open ports: 4) Tj
+T*
+(Services detected: 4) Tj
+T*
+() Tj
+T*
+(Risk indicators are preliminary review prompts, not vulnerability proof.) Tj
+T*
+() Tj
+T*
+(Host: 192.168.56.10 \(demo-web.lab\)) Tj
+T*
+(Status: up; closed: 1; filtered: 0) Tj
+T*
+(  22/tcp  open  ssh  -  OpenSSH 9.2) Tj
+T*
+(    Informational: SSH is commonly used for remote administration; confirm it is expected.) Tj
+T*
+(  80/tcp  open  http  -  nginx 1.24) Tj
+T*
+(    No automatic flag: No rule is configured for this port.) Tj
+T*
+() Tj
+T*
+(Host: 192.168.56.20 \(demo-files.lab\)) Tj
+T*
+(Status: up; closed: 0; filtered: 1) Tj
+T*
+(  21/tcp  open  ftp  -  vsftpd 3.0.5) Tj
+T*
+(    Review recommended: FTP should be reviewed because it may expose credentials or data.) Tj
+T*
+(  445/tcp  open  microsoft-ds  -  No product/version supplied) Tj
+T*
+(    Review recommended: SMB exposure should be reviewed and restricted as appropriate.) Tj
+T*
+() Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000001374 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1500
+%%EOF
